@@ -1,1 +1,22 @@
-
+<?xml version="1.0" encoding="utf-8"?>
+<updates>
+  <update>
+    <name>JT Smart Modal</name>
+    <description>JT Smart Modal 2.0.0 for Joomla 6.2.2 and later in the Joomla 6 series.</description>
+    <element>mod_jtsmartmodalpro</element>
+    <type>module</type>
+    <client>site</client>
+    <version>2.0.0</version>
+    <infourl title="Release notes">https://github.com/JoomTheme-Extensions/JTSmartModal/releases/tag/v2.0.0</infourl>
+    <changelogurl>https://raw.githubusercontent.com/JoomTheme-Extensions/JTSmartModal/main/updates/changelog.xml</changelogurl>
+    <downloads>
+      <downloadurl type="full" format="zip">https://github.com/JoomTheme-Extensions/JTSmartModal/releases/download/v2.0.0/mod_jtsmartmodalpro-2.0.0.zip</downloadurl>
+    </downloads>
+    <sha256>43b488dad56e65a4f4437e84caf25b32d32957bec45aebb3f615b58d1ff5cd1e</sha256>
+    <tags><tag>stable</tag></tags>
+    <maintainer>JoomTheme Extensions</maintainer>
+    <maintainerurl>https://github.com/JoomTheme-Extensions</maintainerurl>
+    <targetplatform name="joomla" version="6\.(?:2\.(?:[2-9]|[1-9][0-9]+)|(?:[3-9]|[1-9][0-9]+)\.[0-9]+)(?:$|-)"/>
+    <php_minimum>8.3.0</php_minimum>
+  </update>
+</updates>

@@ -1,1 +1,26 @@
-
+<?xml version="1.0" encoding="utf-8"?>
+<changelogs>
+  <changelog>
+    <element>mod_jtsmartmodalpro</element>
+    <type>module</type>
+    <version>2.0.0</version>
+    <addition>
+      <item>Display a coupon with a copy button, localized feedback, terms and an optional dismiss button.</item>
+      <item>Open offers with a built-in button and reset display limits with a campaign identifier.</item>
+      <item>Allow visitors to stop automatic closing. Add image alternative text and a no-animation option.</item>
+    </addition>
+    <change>
+      <item>Check audience, URL rules and campaign dates on the server.</item>
+      <item>Move updates to GitHub and retain the existing module identifier.</item>
+    </change>
+    <fix>
+      <item>Prevent horizontal scrolling in the modal and improve Turkish and English labels.</item>
+    </fix>
+    <remove>
+      <item>Remove commercial license activation, stored activation details and paid download keys.</item>
+    </remove>
+    <note>
+      <item>Requires Joomla 6.2.2 or later in the 6.x series and PHP 8.3 or later. Back up before upgrading and review template overrides.</item>
+    </note>
+  </changelog>
+</changelogs>

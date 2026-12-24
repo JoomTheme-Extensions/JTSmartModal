@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 510" width="1280" height="510" role="img" aria-labelledby="title">
+<title id="title">JT Smart Modal for Joomla — a welcome offer with a copyable coupon</title>
+<defs>
+ <linearGradient id="mint" x2="1" y2="1"><stop stop-color="#ecfff8"/><stop offset="1" stop-color="#b8f1df"/></linearGradient>
+ <linearGradient id="navy"><stop stop-color="#132957"/><stop offset="1" stop-color="#3a407c"/></linearGradient>
+ <filter id="shadow" x="-40%" width="180%" y="-40%" height="200%"><feDropShadow dx="0" dy="12" stdDeviation="13" flood-color="#122951" flood-opacity=".16"/></filter>
+ <g id="window" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="-12" y="-10" width="24" height="20" rx="3"/><path d="M-12 -3H12M-7 3H1"/></g>
+ <path id="spark" d="M0-12Q1-1 12 0Q1 1 0 12Q-1 1-12 0Q-1-1 0-12"/>
+</defs>
+<rect width="1280" height="510" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#102343">
+ <rect x="62" y="59" width="42" height="42" rx="11" fill="#00aa78"/>
+ <use href="#window" transform="translate(83 80)" color="white"/>
+ <text x="119" y="88" font-size="25" font-weight="bold">JoomTheme Extensions</text>
+ <g font-size="105" font-weight="bold" letter-spacing="-5"><text x="57" y="219">JT Smart</text><text x="57" y="320" fill="#009b6e">Modal</text></g>
+ <text x="63" y="390" font-size="32">Offers, coupons and</text><text x="63" y="430" font-size="32">announcements for Joomla.</text>
+ <path d="M545 227C521 117 627 81 766 92S1014-4 1163 79C1320 173 1185 442 1052 471S948 411 782 438S563 339 545 227" fill="url(#mint)"/>
+ <use href="#spark" x="584" y="85" fill="#ffa226"/><use href="#spark" x="1164" y="417" fill="#00a57c"/>
+ <path d="M522 160l-18-9m22-4-10-18m3 46-18 3" fill="none" stroke="#08b487" stroke-width="6" stroke-linecap="round"/>
+ <g transform="translate(626 66)">
+  <rect width="528" height="380" rx="23" fill="white" filter="url(#shadow)"/>
+  <circle cx="486" cy="42" r="19" stroke="#d6dfec" fill="#fff"/>
+  <path d="M480 36l12 12m0-12-12 12" stroke="#102343" stroke-width="2.6" stroke-linecap="round"/>
+  <text x="36" y="51" font-size="16" font-weight="bold" letter-spacing="1.5" fill="#204cac">WELCOME OFFER</text>
+  <text x="35" y="104" font-size="36" font-weight="bold" letter-spacing="-1">20% off your first order</text>
+  <text x="36" y="142" font-size="20">Use this code at checkout.</text>
+  <rect x="36" y="167" width="456" height="76" rx="13" stroke="#2452b5" stroke-width="1.6" stroke-dasharray="5 4" fill="#f8fbff"/>
+  <text x="56" y="214" font-family="monospace" font-weight="bold" font-size="24" letter-spacing="1">HELLO20</text>
+  <rect x="341" y="181" width="136" height="48" rx="10" fill="white" stroke="#214db0"/>
+  <g text-anchor="middle" font-size="19" font-weight="bold" fill="#204cac">
+   <text x="409" y="212">Copy code</text>
+   <rect x="36" y="261" width="456" height="55" rx="11"/>
+   <text x="264" y="295" fill="white" font-size="21">Shop now</text>
+   <text x="264" y="352" font-size="17">Maybe later</text>
+  </g>
+ </g>
+</g></svg>
